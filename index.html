@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Calendar Using JavaScript | Alibek web</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="hero">
+        <div class="calendar">
+           <div class="calendar-item">
+                    <div class="left">
+                <p id="date">17</p>
+                <p id="day">Tuesday</p>
+            </div>
+            <div class="right">
+                <p id="month">February</p>
+                <p id="year">2026</p>
+            
+        </div>
+           </div>
+        <div class="clock">
+            <p id="clock">4:37</p>
+        </div>
+    </div>
+    <script>
+     const date = document.getElementById("date");
+     const day = document.getElementById("day");
+     const month = document.getElementById("month");
+     const year = document.getElementById("year");
+     const clock = document.getElementById("clock").textContent = new Date().toLocaleTimeString();
+
+     const today = new Date();
+
+     const weekDays = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" ];
+     const allMonth = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+
+     date.innerHTML =(today.getDate()<10?"0":"") + today.getDate();
+     day.innerHTML = weekDays[today.getDay()];
+     month.innerHTML = allMonth[today.allMonth()];
+     year.innerHTML = today.getFullYear();
+     clock.innerHTML = today.getHours();
+    </script>
+</body>
+</html>
